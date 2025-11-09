@@ -1,0 +1,19 @@
+/**
+ * Theme Name: Finaxis BD
+ * Theme URI: https://finaxisbd.com
+ * Author: Finaxis BD Team
+ * Author URI: https://finaxisbd.com
+ * Description: Custom WordPress theme for Finaxis BD - Building wealth, creating futures. Expert Business Consulting Services to Drive Growth and Efficiency.
+ * Version: 1.0.0
+ * License: GNU General Public License v2 or later
+ * License URI: http://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain: finaxisbd
+ * Template: finaxisglobal-framework
+ */
+
+/* Import parent theme styles */
+@import url('../finaxisglobal-framework/style.css');
+
+/* Theme-specific customizations */
+
+
