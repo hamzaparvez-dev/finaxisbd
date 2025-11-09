@@ -1,7 +1,7 @@
 # Finaxis BD Website Setup Guide
 
 ## Overview
-This is a WordPress website for **Finaxis BD** (finaxisbd.com), based on the structure and design of finaxisglobal.ae.
+This is a WordPress website for **Finaxis BD** (finaxisbd.com), based on the structure and design of finaxisbd.com.
 
 ## Prerequisites
 - PHP 7.4 or higher
